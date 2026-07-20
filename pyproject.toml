@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "sigsig"
+version = "0.1.0"
+description = "EVM calldata decoder, encoder, and 4byte function selector lookup"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["ethereum", "evm", "calldata", "abi", "4byte", "solidity", "web3", "security"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Disassemblers",
+    "Topic :: Security",
+]
+
+[project.scripts]
+sigsig = "sigsig.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jerrytriple8/sigsig"
+Repository = "https://github.com/Jerrytriple8/sigsig"
